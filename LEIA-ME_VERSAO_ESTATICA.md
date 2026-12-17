@@ -1,6 +1,6 @@
 # Risco de Crédito — Visão de Mercado · versão estática
 
-Cópia do aplicativo com os dados congelados na rodada de **15/12/2026** (origem: commit `cd4ef14`).
+Cópia do aplicativo com os dados congelados na rodada de **15/12/2026** (origem: commit `1d75c34`).
 Não há agendamento nem botão que dispare rodadas. O aplicativo só lê `saida/historico`, `saida/recalibragem` e `saida/relatorio`.
 A provisão e os sinais de alerta continuam calculando sob demanda, em memória, sobre a base congelada.
 
