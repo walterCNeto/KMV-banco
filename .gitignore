@@ -1,0 +1,25 @@
+raw/
+work/
+saida/*
+!saida/historico/
+!saida/recalibragem/
+!saida/relatorio/
+saida/relatorio/*
+!saida/relatorio/KMV_B3_relatorio.pdf
+__pycache__/
+# relatório: fig/ e tex/ são saídas geradas; auxiliares do LaTeX
+relatorio/fig/
+relatorio/tex/
+relatorio/relatorio.pdf
+relatorio/*.aux
+relatorio/*.log
+relatorio/*.fls
+relatorio/*.fdb_latexmk
+relatorio/*.out
+relatorio/*.toc
+relatorio/*.xdv
+relatorio/*.synctex.gz
+relatorio/*.bbl
+relatorio/*.blg
+relatorio/*.lof
+relatorio/*.lot
